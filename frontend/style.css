@@ -1,0 +1,83 @@
+/* Custom styles to complement Tailwind */
+.nav-link {
+    @apply px-3 py-2 rounded-md text-sm font-medium hover:bg-white/10 transition-colors;
+}
+
+.mobile-nav-link {
+    @apply block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-white/10 transition-colors;
+}
+
+.form-input {
+    @apply mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-blue-300 focus:ring focus:ring-blue-200 focus:ring-opacity-50;
+}
+
+.form-select {
+    @apply mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-blue-300 focus:ring focus:ring-blue-200 focus:ring-opacity-50;
+}
+
+.form-textarea {
+    @apply mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-blue-300 focus:ring focus:ring-blue-200 focus:ring-opacity-50;
+}
+
+.card {
+    @apply bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow;
+}
+
+.btn-primary {
+    @apply bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg shadow-md transition-colors;
+}
+
+.btn-secondary {
+    @apply bg-gray-500 hover:bg-gray-600 text-white px-4 py-2 rounded-lg shadow-md transition-colors;
+}
+
+.status-badge {
+    @apply px-2 py-1 rounded-full text-xs font-medium;
+}
+
+.status-active {
+    @apply bg-red-100 text-red-800;
+}
+
+.status-contained {
+    @apply bg-yellow-100 text-yellow-800;
+}
+
+.status-resolved {
+    @apply bg-green-100 text-green-800;
+}
+
+/* Animation classes */
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+.slide-down {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-10px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Dropdown styles */
+#nav-dropdown {
+    transform-origin: top;
+    transition: all 0.2s ease-out;
+}
+
+#nav-dropdown.hidden {
+    transform: scaleY(0);
+    opacity: 0;
+}
+
+#nav-dropdown:not(.hidden) {
+    transform: scaleY(1);
+    opacity: 1;
+}
